@@ -1,0 +1,23 @@
+{
+  "accuracy": 0.97872,
+  "precision": 0.9998744060452557,
+  "recall": 0.9783307731694828,
+  "f1_binary": 0.9889852791983271,
+  "f1_macro": 0.8381140387761183,
+  "f1_weighted": 0.9818943308984833,
+  "fpr": 0.005106382978723404,
+  "tp": 286602,
+  "tn": 7014,
+  "fp": 36,
+  "fn": 6348,
+  "auroc": 0.9943648016811136,
+  "dataset": "CICIoT2023",
+  "model": "transformer",
+  "split": "stratified",
+  "seed": 42,
+  "sampled_rows": 2000000,
+  "features": 39,
+  "attack_rate": 0.9764995,
+  "seconds": 248.48686100001214,
+  "test_inference_seconds": 2.146484600030817
+}
