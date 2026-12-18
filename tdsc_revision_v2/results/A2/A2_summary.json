@@ -1,0 +1,10 @@
+{
+  "status": "A2 complete",
+  "training": false,
+  "llm_inference": false,
+  "validation_samples": 26302,
+  "test_samples": 82332,
+  "matched_coverage_retrospective": true,
+  "thresholds_selected_on_validation": true,
+  "conformal_exchangeability_verified": false
+}

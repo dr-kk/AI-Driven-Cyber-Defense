@@ -1,0 +1,3 @@
+Model,Samples,Gate_accepted,Gate_errors,Final_accepted,Final_deferred,Final_errors,Coverage_pct,Selective_risk_pct,Selective_accuracy_pct,Errors_deferred,Correct_cases_deferred,Accepted_FP,Accepted_FN,Schema_pct,Feature_value_pct,Median_latency_s,P95_latency_s
+qwen2.5:3b,1000,828,331,705,295,316,70.5,44.82269503546099,55.17730496453901,15,108,178,138,99.63768115942028,99.63768115942028,11.717968900004053,12.824774979989161
+llama3.2:3b,1000,828,331,76,924,22,7.6,28.947368421052634,71.05263157894737,309,443,22,0,95.77294685990339,39.251207729468604,8.829022650010302,10.767053319998377

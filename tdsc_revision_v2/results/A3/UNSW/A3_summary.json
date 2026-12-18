@@ -1,0 +1,15 @@
+{
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "split_seed": 42,
+  "train_samples": 149039,
+  "validation_samples": 26302,
+  "test_samples": 82332,
+  "common_validation_partition": true,
+  "threshold_selection": "validation only",
+  "independent_test_replication": false,
+  "ensemble_type": "three stochastic XGBoost models"
+}

@@ -1,0 +1,227 @@
+sample_id,model,benchmark_group,y_true,detector_prediction,evidence_prediction,detector_confidence,evidence_confidence,probability_divergence,gate_passed,llm_invoked,schema_valid,feature_value_valid,decision_consistent,llm_prediction,llm_abstain,final_prediction,accepted,latency_seconds,raw_response,status,generated_tokens,done_reason
+UNSW_test_074137,qwen2.5:3b,HC_FP,0,1,1,0.8444784,0.811539383009087,0.03293901699091295,True,True,True,True,True,1.0,False,1.0,True,7.3899341999785975,"{
+  ""decision"": 1,
+  ""confidence"": 0.811539383009087,
+  ""reason"": ""Primary and secondary detectors both indicate an attack with high confidence."",
+  ""evidence"": [
+    {
+      ""feature"": ""proto"",
+      ""value"": ""tcp""
+    },
+    {
+      ""feature"": ""state"",
+      ""value"": ""FIN""
+    },
+    {
+      ""feature"": ""sbytes"",
+      ""value"": ""1000""
+    },
+    {
+      ""feature"": ""dbytes"",
+      ""value"": ""732""
+    },
+    {
+      ""feature"": ""rate"",
+      ""value"": ""27.190596""
+    }
+  ],
+  ""abstain"": false
+}",accepted,171.0,stop
+UNSW_test_042091,qwen2.5:3b,HC_FP,0,1,1,0.89761823,0.6358995136396376,0.26171871636036237,False,False,False,False,False,,,,False,0.0,,gate_deferred,,
+UNSW_test_067715,qwen2.5:3b,HC_FP,0,1,1,0.8866244,0.7462333979637988,0.14039100203620114,True,True,True,True,True,1.0,False,1.0,True,6.522162799985381,"{
+  ""decision"": 1,
+  ""confidence"": 0.8,
+  ""reason"": ""High confidence from both detectors, with divergence in probabilities."",
+  ""evidence"": [
+    {
+      ""feature"": ""dur"",
+      ""value"": 1.498
+    },
+    {
+      ""feature"": ""proto"",
+      ""value"": ""tcp""
+    },
+    {
+      ""feature"": ""state"",
+      ""value"": ""FIN""
+    },
+    {
+      ""feature"": ""sbytes"",
+      ""value"": 1234
+    },
+    {
+      ""feature"": ""dbytes"",
+      ""value"": 834
+    }
+  ],
+  ""abstain"": false
+}",accepted,152.0,stop
+UNSW_test_066332,qwen2.5:3b,HC_FP,0,1,1,0.9303538,0.7129400853135545,0.21741371468644555,True,True,True,True,True,1.0,False,1.0,True,7.708313499984797,"{
+  ""decision"": 1,
+  ""confidence"": 0.8196919926671093,
+  ""reason"": ""Primary and secondary detectors agree on attack with high confidence."",
+  ""evidence"": [
+    {
+      ""feature"": ""proto"",
+      ""value"": ""tcp""
+    },
+    {
+      ""feature"": ""state"",
+      ""value"": ""FIN""
+    },
+    {
+      ""feature"": ""sbytes"",
+      ""value"": ""2516""
+    },
+    {
+      ""feature"": ""dbytes"",
+      ""value"": ""268""
+    },
+    {
+      ""feature"": ""rate"",
+      ""value"": ""18.207949""
+    }
+  ],
+  ""abstain"": false
+}",accepted,171.0,stop
+UNSW_test_080825,qwen2.5:3b,HC_TN,0,0,0,0.9981879,0.9829097788519408,0.0152781394480592,True,True,True,True,True,0.0,False,0.0,True,7.264650500001153,"{
+  ""decision"": 0,
+  ""confidence"": 0.9981879,
+  ""reason"": ""Primary and secondary detectors agree on benign behavior."",
+  ""evidence"": [
+    {
+      ""feature"": ""dur"",
+      ""value"": ""1e-05""
+    },
+    {
+      ""feature"": ""proto"",
+      ""value"": ""tcp""
+    },
+    {
+      ""feature"": ""state"",
+      ""value"": ""REQ""
+    },
+    {
+      ""feature"": ""sbytes"",
+      ""value"": ""90""
+    },
+    {
+      ""feature"": ""sttl"",
+      ""value"": ""254""
+    }
+  ],
+  ""abstain"": false
+}",accepted,154.0,stop
+UNSW_test_042934,qwen2.5:3b,HC_FP,0,1,0,0.8485102,0.5994360047037759,0.4479462047037759,False,False,False,False,False,,,,False,0.0,,gate_deferred,,
+UNSW_test_072261,qwen2.5:3b,HC_FP,0,1,1,0.89455545,0.7930626733603792,0.10149277663962086,True,True,True,True,True,1.0,False,1.0,True,7.442128700000467,"{
+  ""decision"": 1,
+  ""confidence"": 0.8,
+  ""reason"": ""High confidence from both detectors, strong evidence of attack."",
+  ""evidence"": [
+    {
+      ""feature"": ""dur"",
+      ""value"": ""8e-06""
+    },
+    {
+      ""feature"": ""proto"",
+      ""value"": ""udp""
+    },
+    {
+      ""feature"": ""state"",
+      ""value"": ""REQ""
+    },
+    {
+      ""feature"": ""sbytes"",
+      ""value"": ""78""
+    },
+    {
+      ""feature"": ""rate"",
+      ""value"": ""125000.0003""
+    }
+  ],
+  ""abstain"": false
+}",accepted,157.0,stop
+UNSW_test_079454,qwen2.5:3b,HC_FP,0,1,1,0.8923157,0.7305891428103622,0.1617265571896378,True,True,True,True,True,1.0,False,1.0,True,7.413512400002219,"{
+  ""decision"": 1,
+  ""confidence"": 0.8,
+  ""reason"": ""High confidence from both detectors, divergence in attack probability."",
+  ""evidence"": [
+    {
+      ""feature"": ""dur"",
+      ""value"": 1.195128
+    },
+    {
+      ""feature"": ""proto"",
+      ""value"": ""tcp""
+    },
+    {
+      ""feature"": ""state"",
+      ""value"": ""FIN""
+    },
+    {
+      ""feature"": ""sbytes"",
+      ""value"": 1012
+    },
+    {
+      ""feature"": ""dbytes"",
+      ""value"": 784
+    }
+  ],
+  ""abstain"": false
+}",accepted,155.0,stop
+UNSW_test_048892,qwen2.5:3b,HC_FN,1,0,0,0.87903816,0.6875814683970785,0.19145667160292149,True,True,True,True,True,0.0,False,0.0,True,8.032941799989203,"{
+  ""decision"": 0,
+  ""confidence"": 0.7885285316029215,
+  ""reason"": ""Both classifiers agree on benign, with high confidence."",
+  ""evidence"": [
+    {
+      ""feature"": ""dur"",
+      ""value"": 0.489045
+    },
+    {
+      ""feature"": ""proto"",
+      ""value"": ""tcp""
+    },
+    {
+      ""feature"": ""state"",
+      ""value"": ""FIN""
+    },
+    {
+      ""feature"": ""sbytes"",
+      ""value"": 648
+    },
+    {
+      ""feature"": ""dbytes"",
+      ""value"": 268
+    }
+  ],
+  ""abstain"": false
+}",accepted,168.0,stop
+UNSW_test_002186,qwen2.5:3b,HC_TP,1,1,1,0.9989128,0.9870493936808866,0.011863406319113423,True,True,True,True,True,1.0,False,1.0,True,7.248436699999729,"{
+  ""decision"": 1,
+  ""confidence"": 0.9989128,
+  ""reason"": ""High confidence from both detectors, strong evidence of attack."",
+  ""evidence"": [
+    {
+      ""feature"": ""proto"",
+      ""value"": ""tcp""
+    },
+    {
+      ""feature"": ""service"",
+      ""value"": ""http""
+    },
+    {
+      ""feature"": ""state"",
+      ""value"": ""FIN""
+    },
+    {
+      ""feature"": ""sttl"",
+      ""value"": 62
+    },
+    {
+      ""feature"": ""dttl"",
+      ""value"": 252
+    }
+  ],
+  ""abstain"": false
+}",accepted,152.0,stop

@@ -1,0 +1,4 @@
+cases,e3_accuracy,e4a_accuracy,accuracy_change_pp,prediction_changes,both_correct,both_wrong,improved,degraded,e3_attack_rate,e4a_attack_rate,e3_false_positive_rate,e4a_false_positive_rate,e3_false_negative_rate,e4a_false_negative_rate,mcnemar_exact_p,model,holm_adjusted_p,significant_after_holm
+1000,0.468,0.515,4.699999999999998,403,290,307,225,178,0.576,0.967,0.608,0.952,0.456,0.018,0.0218223515087392,qwen2.5_3b,0.0436447030174784,True
+1000,0.5,0.426,-7.400000000000001,182,372,446,54,128,0.0,0.182,0.0,0.256,1.0,0.892,4.119983408748639e-08,llama3.2_3b,1.2359950226245918e-07,True
+1000,0.496,0.501,0.5000000000000004,495,251,254,250,245,0.504,0.999,0.508,0.998,0.5,0.0,0.8573431434743845,qwen2.5_7b,0.8573431434743845,False

@@ -1,0 +1,9 @@
+model,mode,n,direct_mismatches,metadata_discrepancies,ambiguous_transfers,grounding_gaps,any_screen_flag,attack_subtype_mentions
+foundation-sec_1.1-8b-fixed,DA,1000,0,0,18,0,18,1
+foundation-sec_1.1-8b-fixed,EO,1000,0,0,63,0,63,3
+llama3.2_3b,DA,1000,0,277,0,0,277,0
+llama3.2_3b,EO,1000,0,0,0,0,0,3
+qwen2.5_3b,DA,1000,22,20,53,226,307,299
+qwen2.5_3b,EO,1000,167,0,186,347,538,761
+qwen2.5_7b,DA,1000,2,0,49,0,51,64
+qwen2.5_7b,EO,1000,1,0,0,1,2,333

@@ -1,0 +1,3 @@
+Split,Samples,Benign,Attack,Attack_prior_pct,Mean_predicted_attack_probability
+validation,26302,8400,17902,68.06326515093909,0.6615078299019074
+test,82332,37000,45332,55.06000097167566,0.614803370530986

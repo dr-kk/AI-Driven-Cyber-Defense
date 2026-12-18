@@ -1,0 +1,33 @@
+{
+  "validation": {
+    "cases": 26302,
+    "detector_accuracy": 0.9572656071781613,
+    "evidence_accuracy": 0.9466960687400198,
+    "evidence_macro_f1": 0.9397439893216701,
+    "evidence_auroc": 0.9925521490017079,
+    "decision_conflicts": 668,
+    "conflict_rate": 0.025397308189491295,
+    "detector_errors": 1124,
+    "detector_errors_flagged": 195,
+    "error_detection_recall": 0.17348754448398576,
+    "correct_detector_cases_flagged": 473,
+    "false_conflict_rate": 0.018786241957264277,
+    "conflict_precision": 0.29191616766467066
+  },
+  "test": {
+    "cases": 82332,
+    "detector_accuracy": 0.9010226886265364,
+    "evidence_accuracy": 0.9092940776368849,
+    "evidence_macro_f1": 0.9069528032352103,
+    "evidence_auroc": 0.9845467848617169,
+    "decision_conflicts": 3661,
+    "conflict_rate": 0.04446630714667444,
+    "detector_errors": 8149,
+    "detector_errors_flagged": 2171,
+    "error_detection_recall": 0.26641305681678734,
+    "correct_detector_cases_flagged": 1490,
+    "false_conflict_rate": 0.020085464324710513,
+    "conflict_precision": 0.5930073750341437
+  },
+  "training_seconds": 13.420860799989896
+}

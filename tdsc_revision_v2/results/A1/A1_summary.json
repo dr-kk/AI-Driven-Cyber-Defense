@@ -1,0 +1,11 @@
+{
+  "status": "A1 complete",
+  "new_training": false,
+  "new_llm_inference": false,
+  "benchmark_samples": 1000,
+  "population_samples": 82332,
+  "break_even_FN_FP_ratio": 12.461538461538462,
+  "cost_assumptions": "Unit FP cost, variable FN cost, equal deferral cost at matched coverage",
+  "calibration_bins": 15,
+  "adaptive_bins_preserve_probability_ties": true
+}

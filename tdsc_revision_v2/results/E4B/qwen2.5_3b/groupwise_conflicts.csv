@@ -1,0 +1,6 @@
+benchmark_group_e3,cases,changed,improved,degraded,both_correct,both_wrong
+HC_FN,194,170,170,0,24,0
+HC_FP,250,0,0,0,0,250
+HC_TN,250,174,1,173,23,53
+HC_TP,250,8,3,5,238,4
+LC_FN,56,51,51,0,5,0

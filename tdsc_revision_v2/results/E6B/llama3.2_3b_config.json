@@ -1,0 +1,16 @@
+{
+  "model": "llama3.2:3b",
+  "system": "\nYou are a network security incident triage assistant.\n\nAssess the supplied network flow evidence,\nprimary detector and secondary evidence assessor.\n\nBoth classifiers can be wrong.\n\nReturn exactly one JSON object containing:\n\ndecision: integer 0 for benign or 1 for attack\nconfidence: number between 0 and 1\nreason: concise explanation, maximum 30 words\nevidence: list of 3 to 5 objects, each containing\nfeature and value copied from the network flow\nabstain: boolean\n\nEach evidence object must contain exactly:\nfeature: original feature name\nvalue: original observed feature value\n\nDo not invent feature names or values.\nDo not invent external observations.\nIf evidence is insufficient or contradictory,\nset abstain to true.\n",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 512
+  },
+  "tau": 0.75,
+  "eta": 0.6,
+  "delta": 0.25,
+  "input_sha256": "8dcf28610bc661e54fa245b1ea9dda1d3763fa3f628a46e3767b9c7f333a5260",
+  "assessor_sha256": "c7ff66f56a2787693256de3da3303033058aaf123147f169161aefb2f5ccb425",
+  "script_sha256": "076b6be2a8e7856babe9eed25bea16b40ed556a859df62599336a4c6795665e4"
+}

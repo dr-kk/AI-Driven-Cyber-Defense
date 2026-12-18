@@ -1,0 +1,70 @@
+                      model mode    n  direct_mismatches  metadata_discrepancies  ambiguous_transfers  grounding_gaps  any_screen_flag  attack_subtype_mentions
+foundation-sec_1.1-8b-fixed   DA 1000                  0                       0                   18               0               18                        1
+foundation-sec_1.1-8b-fixed   EO 1000                  0                       0                   63               0               63                        3
+                llama3.2_3b   DA 1000                  0                     277                    0               0              277                        0
+                llama3.2_3b   EO 1000                  0                       0                    0               0                0                        3
+                 qwen2.5_3b   DA 1000                 22                      20                   53             226              307                      299
+                 qwen2.5_3b   EO 1000                167                       0                  186             347              538                      761
+                 qwen2.5_7b   DA 1000                  2                       0                   49               0               51                       64
+                 qwen2.5_7b   EO 1000                  1                       0                    0               1                2                      333
+
+ flags
+positive_loss_with_zero_loss 192
+
+ metadata_flags
+metadata_probability_direction 293
+metadata_detector_label 4
+
+ ambiguous_flags
+zero_transfer_with_positive_bytes 369
+
+ gap_flags
+synack_rate_not_measured 255
+state_sequence_not_measured 199
+syn_specific_loss_not_measured 174
+
+Structural compliance among screened flagged narratives 1.0 0.7157643312101911
+
+Exemplars by rule
+
+positive_loss_with_zero_loss
+     model mode        sample_id                                                                                                    reason  p_attack  detector_prediction proto state  sloss  dloss  sbytes  dbytes  synack
+qwen2.5_3b   DA UNSW_test_004288        High packet loss and zero bytes transferred suggest an attack, likely a SYN flood or similar DDoS.  0.999954                    1  unas   INT      0      0     200       0     0.0
+qwen2.5_3b   DA UNSW_test_002639 High packet loss and zero bytes transferred suggest an attack, despite high confidence from the detector.  0.999808                    1  unas   INT      0      0     200       0     0.0
+qwen2.5_3b   DA UNSW_test_050239     High packet loss and zero data transfer suggest an attack, despite high confidence from the detector.  0.999529                    1  unas   INT      0      0     200       0     0.0
+
+metadata_detector_label
+     model mode        sample_id                                                                                                       reason  p_attack  detector_prediction proto state  sloss  dloss  sbytes  dbytes   synack
+qwen2.5_3b   DA UNSW_test_026050 High confidence attack prediction despite low service traffic, unusual state transition and high loss rates.  0.000064                    0   tcp   FIN     11     15    2934    3742 0.000531
+qwen2.5_3b   DA UNSW_test_034128        High confidence attack prediction despite low FTP login rate and typical FTP traffic characteristics.  0.000022                    0   tcp   FIN     11     15    2934    3742 0.000533
+qwen2.5_3b   DA UNSW_test_030903 High confidence attack prediction despite low service traffic, unusual state transition and high loss rates.  0.000048                    0   tcp   FIN     11     15    2934    3742 0.000567
+
+metadata_probability_direction
+     model mode        sample_id                                                                                         reason  p_attack  detector_prediction proto state  sloss  dloss  sbytes  dbytes  synack
+qwen2.5_3b   DA UNSW_test_071935      High attack probability (94.6%) and no legitimate traffic detected, suggesting an attack.  0.053740                    0   udp   INT      0      0    1064       0     0.0
+qwen2.5_3b   DA UNSW_test_051273 High attack probability (82%) and no legitimate traffic (dpkts=0, dbytes=0) suggest an attack.  0.177177                    0   udp   INT      0      0     840       0     0.0
+qwen2.5_3b   DA UNSW_test_002224                             High attack probability (9.1%) and no legitimate traffic detected.  0.090662                    0   udp   INT      0      0     858       0     0.0
+
+zero_transfer_with_positive_bytes
+     model mode        sample_id                                                                                                                 reason  p_attack  detector_prediction proto state  sloss  dloss  sbytes  dbytes  synack
+qwen2.5_3b   DA UNSW_test_001285 Low packet count and no data transfer suggest benign traffic, despite high confidence in detector's attack prediction.  0.176657                    0   udp   INT      0      0    1064       0     0.0
+qwen2.5_3b   DA UNSW_test_049433                                                   UDP with no data transfer and low flow rate suggest benign activity.  0.343761                    0   udp   INT      0      0     156       0     0.0
+qwen2.5_3b   DA UNSW_test_018605    The flow is dominated by DNS traffic with no data transfer, suggesting a potential DNS query rather than an attack.  0.999975                    1   udp   INT      0      0     114       0     0.0
+
+state_sequence_not_measured
+     model mode        sample_id                                                                                                                 reason  p_attack  detector_prediction proto state  sloss  dloss  sbytes  dbytes   synack
+qwen2.5_3b   DA UNSW_test_042934                        High SYN-ACK rate and multiple TCP state transitions suggest an attack, despite benign service.  0.848510                    1   tcp   FIN      2      2     796    1166 0.070169
+qwen2.5_3b   DA UNSW_test_080315            High SYNACK rate and multiple TCP state transitions suggest an attack, despite benign detection confidence.  0.980472                    1   tcp   FIN      2      2     916    1384 0.085821
+qwen2.5_3b   DA UNSW_test_073732 High SYN-ACK rate and loss suggest potential DDoS attack, with unusual state transitions and low response body length.  0.884753                    1   tcp   FIN      2      1     574     268 0.072734
+
+syn_specific_loss_not_measured
+     model mode        sample_id                                                                                      reason  p_attack  detector_prediction proto state  sloss  dloss  sbytes  dbytes  synack
+qwen2.5_3b   DA UNSW_test_075267 High SYN loss and zero bytes received on destination indicate a potential SYN flood attack.  0.007653                    0   tcp   REQ      1      0      90       0     0.0
+qwen2.5_3b   DA UNSW_test_068895                      High SYN loss and zero data packets received, indicative of an attack.  0.002330                    0   tcp   REQ      1      0      90       0     0.0
+qwen2.5_3b   DA UNSW_test_068969  High SYN loss and zero payload size suggest an attack, despite low confidence in detector.  0.002535                    0   tcp   REQ      1      0      90       0     0.0
+
+synack_rate_not_measured
+     model mode        sample_id                                                    reason  p_attack  detector_prediction proto state  sloss  dloss  sbytes  dbytes   synack
+qwen2.5_3b   DA UNSW_test_074137 High SYN-ACK rate and loss suggest potential DDoS attack.  0.844478                    1   tcp   FIN      3      2    1000     732 0.083288
+qwen2.5_3b   DA UNSW_test_042091 High SYN-ACK rate and loss suggest potential DDoS attack.  0.897618                    1   tcp   FIN      4      3     774     642 0.071096
+qwen2.5_3b   DA UNSW_test_067715 High SYN-ACK rate and loss suggest potential DDoS attack.  0.886624                    1   tcp   FIN      3      2    1234     834 0.104097

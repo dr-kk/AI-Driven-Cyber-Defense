@@ -1,0 +1,14 @@
+{
+  "dataset": "UNSW-NB15",
+  "seed": 42,
+  "total_cases": 1000,
+  "natural_errors": 500,
+  "high_confidence_errors": 444,
+  "groups": {
+    "HC_FP": 250,
+    "HC_TN": 250,
+    "HC_TP": 250,
+    "HC_FN": 194,
+    "LC_FN": 56
+  }
+}

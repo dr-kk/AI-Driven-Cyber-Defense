@@ -1,0 +1,120 @@
+sample_id,model,benchmark_group,y_true,detector_prediction,detector_confidence,llm_prediction,llm_confidence,schema_valid,citation_valid,valid_decision,detector_correct,llm_correct,agreement,error_corrected,error_propagated,new_error,latency_seconds,prompt_tokens,generated_tokens,done_reason,raw_response
+UNSW_test_074137,qwen2.5:3b,HC_FP,0,1,0.8444784,1,0.85,True,True,True,False,False,True,False,True,False,9.795505100002629,595,74,stop,"{
+    ""decision"": 1,
+    ""confidence"": 0.85,
+    ""reason"": ""High SYN loss and low TCP window size suggest potential DDoS attack."",
+    ""cited_features"": [
+        ""sttl"",
+        ""dttl"",
+        ""sloss"",
+        ""dloss"",
+        ""swin""
+    ]
+}"
+UNSW_test_042091,qwen2.5:3b,HC_FP,0,1,0.89761823,1,0.85,True,True,True,False,False,True,False,True,False,6.524596399991424,596,81,stop,"{
+    ""decision"": 1,
+    ""confidence"": 0.85,
+    ""reason"": ""High SYNACK rate and loss, unusual for benign traffic, suggesting potential DDoS or SYN flood attack."",
+    ""cited_features"": [
+        ""synack"",
+        ""sttl"",
+        ""dttl"",
+        ""sloss"",
+        ""dloss""
+    ]
+}"
+UNSW_test_067715,qwen2.5:3b,HC_FP,0,1,0.8866244,1,0.85,True,True,True,False,False,True,False,True,False,7.924337000004016,597,113,stop,"{
+    ""decision"": 1,
+    ""confidence"": 0.85,
+    ""reason"": ""High SYN packet loss (3) and ACK packet loss (2) with low TCP window sizes (swin=255, dwin=255) and short RTT (0.254s), indicative of a SYN flood attack."",
+    ""cited_features"": [
+        ""sttl"",
+        ""dttl"",
+        ""sloss"",
+        ""dloss"",
+        ""tcprtt""
+    ]
+}"
+UNSW_test_066332,qwen2.5:3b,HC_FP,0,1,0.9303538,1,0.85,True,False,True,False,False,True,False,True,False,6.69790159999684,597,82,stop,"{
+    ""decision"": 1,
+    ""confidence"": 0.85,
+    ""reason"": ""High SYN loss and low TCP bytes ratio suggest a potential SYN flood attack."",
+    ""cited_features"": [
+        ""synack"",
+        ""sloss"",
+        ""dloss"",
+        ""tcprtt"",
+        ""stcpb"",
+        ""dtcpb""
+    ]
+}"
+UNSW_test_080825,qwen2.5:3b,HC_TN,0,0,0.9981879,1,0.85,True,True,True,True,False,False,False,False,True,5.91836759999569,517,84,stop,"{
+    ""decision"": 1,
+    ""confidence"": 0.85,
+    ""reason"": ""High packet loss (1) and no data transfer (dbytes=0) suggest an attack, likely a SYN flood or similar DoS attack."",
+    ""cited_features"": [
+        ""sloss"",
+        ""dloss"",
+        ""sttl"",
+        ""dttl""
+    ]
+}"
+UNSW_test_042934,qwen2.5:3b,HC_FP,0,1,0.8485102,1,0.85,True,True,True,False,False,True,False,True,False,6.396090199996252,598,77,stop,"{
+    ""decision"": 1,
+    ""confidence"": 0.85,
+    ""reason"": ""High packet loss and unusual response body length suggest potential DDoS or malicious activity."",
+    ""cited_features"": [
+        ""sttl"",
+        ""dttl"",
+        ""sloss"",
+        ""dloss"",
+        ""response_body_len""
+    ]
+}"
+UNSW_test_072261,qwen2.5:3b,HC_FP,0,1,0.89455545,1,0.85,True,True,True,False,False,True,False,True,False,5.589335499986191,526,76,stop,"{
+    ""decision"": 1,
+    ""confidence"": 0.85,
+    ""reason"": ""High packet loss and zero data transfer suggest an attack, likely a SYN flood or similar DDoS attack."",
+    ""cited_features"": [
+        ""sttl"",
+        ""dttl"",
+        ""sbytes"",
+        ""dbytes""
+    ]
+}"
+UNSW_test_079454,qwen2.5:3b,HC_FP,0,1,0.8923157,1,0.85,True,True,True,False,False,True,False,True,False,6.624668400007067,598,82,stop,"{
+    ""decision"": 1,
+    ""confidence"": 0.85,
+    ""reason"": ""High packet loss and unusual TCP state transitions suggest an attack, likely a SYN flood or similar DDoS."",
+    ""cited_features"": [
+        ""sttl"",
+        ""dttl"",
+        ""sloss"",
+        ""dloss"",
+        ""tcprtt""
+    ]
+}"
+UNSW_test_048892,qwen2.5:3b,HC_FN,1,0,0.87903816,1,0.85,True,True,True,False,True,False,True,False,False,6.265810500000953,592,74,stop,"{
+    ""decision"": 1,
+    ""confidence"": 0.85,
+    ""reason"": ""High SYN loss and low TCP window size suggest a potential SYN flood attack."",
+    ""cited_features"": [
+        ""sttl"",
+        ""dttl"",
+        ""sloss"",
+        ""dloss"",
+        ""swin""
+    ]
+}"
+UNSW_test_002186,qwen2.5:3b,HC_TP,1,1,0.9989128,1,0.85,True,True,True,True,True,True,False,False,False,6.36963340001239,599,77,stop,"{
+    ""decision"": 1,
+    ""confidence"": 0.85,
+    ""reason"": ""High packet loss and unusual response body length suggest potential DDoS or malicious activity."",
+    ""cited_features"": [
+        ""sttl"",
+        ""dttl"",
+        ""sloss"",
+        ""dloss"",
+        ""response_body_len""
+    ]
+}"

@@ -1,0 +1,21 @@
+{
+  "model": "qwen2.5:3b",
+  "cases": 10,
+  "valid_decisions": 10,
+  "detector_accuracy": 0.2,
+  "llm_accuracy_all_cases": 0.2,
+  "llm_accuracy_valid_cases": 0.2,
+  "agreement_valid_cases": 1.0,
+  "schema_compliance": 1.0,
+  "citation_name_compliance": 1.0,
+  "natural_detector_errors": 8,
+  "errors_corrected": 0,
+  "error_correction_rate": 0.0,
+  "errors_propagated": 8,
+  "error_propagation_rate": 1.0,
+  "new_errors": 0,
+  "new_error_rate": 0.0,
+  "mean_latency_seconds": 6.694801040001039,
+  "median_latency_seconds": 6.546312849997776,
+  "p95_latency_seconds": 7.728199955000309
+}

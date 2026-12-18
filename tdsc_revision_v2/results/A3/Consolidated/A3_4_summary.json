@@ -1,0 +1,19 @@
+{
+  "status": "A3.4 complete",
+  "new_training": false,
+  "new_llm_inference": false,
+  "bootstrap_repetitions": 2000,
+  "bootstrap_type": "paired IID multinomial bootstrap",
+  "confidence_interval": 0.95,
+  "multiple_testing": "Holm",
+  "paired_tests": 67,
+  "unsw_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "cic_unique_operating_points": 1,
+  "flow_independence_verified": false,
+  "unweighted_reliability_diagram": "Unavailable: raw probabilities not saved",
+  "interpretation": "Intervals and p-values are nominal under flow-level independence"
+}

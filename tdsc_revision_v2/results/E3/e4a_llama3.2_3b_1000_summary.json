@@ -1,0 +1,21 @@
+{
+  "model": "llama3.2:3b",
+  "cases": 1000,
+  "valid_decisions": 1000,
+  "detector_accuracy": 0.5,
+  "llm_accuracy_all_cases": 0.426,
+  "llm_accuracy_valid_cases": 0.426,
+  "agreement_valid_cases": 0.482,
+  "schema_compliance": 1.0,
+  "citation_name_compliance": 0.791,
+  "natural_detector_errors": 500,
+  "errors_corrected": 222,
+  "error_correction_rate": 0.444,
+  "errors_propagated": 278,
+  "error_propagation_rate": 0.556,
+  "new_errors": 296,
+  "new_error_rate": 0.592,
+  "mean_latency_seconds": 6.275772060699906,
+  "median_latency_seconds": 5.5931091499951435,
+  "p95_latency_seconds": 13.065185364997884
+}

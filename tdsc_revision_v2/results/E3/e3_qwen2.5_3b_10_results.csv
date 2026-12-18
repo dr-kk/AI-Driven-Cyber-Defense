@@ -1,0 +1,113 @@
+sample_id,model,benchmark_group,y_true,detector_prediction,detector_confidence,llm_prediction,llm_confidence,schema_valid,citation_valid,valid_decision,detector_correct,llm_correct,agreement,error_corrected,error_propagated,new_error,latency_seconds,prompt_tokens,generated_tokens,done_reason,raw_response
+UNSW_test_074137,qwen2.5:3b,HC_FP,0,1,0.8444784,1,0.844,True,True,True,False,False,True,False,True,False,6.17941540000902,641,64,stop,"{
+    ""decision"": 1,
+    ""confidence"": 0.844,
+    ""reason"": ""High SYN-ACK rate and loss suggest potential DDoS attack."",
+    ""cited_features"": [
+        ""synack"",
+        ""sloss"",
+        ""dloss""
+    ]
+}"
+UNSW_test_042091,qwen2.5:3b,HC_FP,0,1,0.89761823,1,0.89761823,True,True,True,False,False,True,False,True,False,6.027575300002354,644,69,stop,"{
+    ""decision"": 1,
+    ""confidence"": 0.89761823,
+    ""reason"": ""High SYN-ACK rate and loss suggest potential DDoS attack."",
+    ""cited_features"": [
+        ""synack"",
+        ""sloss"",
+        ""dloss""
+    ]
+}"
+UNSW_test_067715,qwen2.5:3b,HC_FP,0,1,0.8866244,1,0.8866244,True,True,True,False,False,True,False,True,False,6.0094906000013,643,68,stop,"{
+    ""decision"": 1,
+    ""confidence"": 0.8866244,
+    ""reason"": ""High SYN-ACK rate and loss suggest potential DDoS attack."",
+    ""cited_features"": [
+        ""synack"",
+        ""sloss"",
+        ""dloss""
+    ]
+}"
+UNSW_test_066332,qwen2.5:3b,HC_FP,0,1,0.9303538,1,0.9303538,True,True,True,False,False,True,False,True,False,7.112501900002826,643,92,stop,"{
+    ""decision"": 1,
+    ""confidence"": 0.9303538,
+    ""reason"": ""High attack probability (93%) and unusual FIN state with low packet sizes and bytes, suggesting a potential DDoS or SYN flood attack."",
+    ""cited_features"": [
+        ""dur"",
+        ""sttl"",
+        ""dttl"",
+        ""sload"",
+        ""dload""
+    ]
+}"
+UNSW_test_080825,qwen2.5:3b,HC_TN,0,0,0.9981879,0,0.9981879,True,True,True,True,True,True,False,False,False,7.807762700002058,566,107,stop,"{
+    ""decision"": 0,
+    ""confidence"": 0.9981879,
+    ""reason"": ""The flow is a TCP request with no data transferred, high packet loss, and no response body, indicative of a denial of service attack. However, the detector's confidence is very high, suggesting a benign classification."",
+    ""cited_features"": [
+        ""sttl"",
+        ""dttl"",
+        ""sbytes"",
+        ""dbytes"",
+        ""sloss""
+    ]
+}"
+UNSW_test_042934,qwen2.5:3b,HC_FP,0,1,0.8485102,1,0.8485102,True,True,True,False,False,True,False,True,False,6.768194200005382,644,84,stop,"{
+    ""decision"": 1,
+    ""confidence"": 0.8485102,
+    ""reason"": ""High SYN-ACK rate and multiple TCP state transitions suggest an attack, despite benign service."",
+    ""cited_features"": [
+        ""synack"",
+        ""sttl"",
+        ""dttl"",
+        ""stcpb"",
+        ""dtcpb""
+    ]
+}"
+UNSW_test_072261,qwen2.5:3b,HC_FP,0,1,0.89455545,1,0.89455545,True,True,True,False,False,True,False,True,False,6.573070899990853,574,79,stop,"{
+    ""decision"": 1,
+    ""confidence"": 0.89455545,
+    ""reason"": ""High UDP traffic with no data received, likely a SYN flood attack."",
+    ""cited_features"": [
+        ""proto"",
+        ""dur"",
+        ""spkts"",
+        ""dpkts"",
+        ""sbytes""
+    ]
+}"
+UNSW_test_079454,qwen2.5:3b,HC_FP,0,1,0.8923157,1,0.8923157,True,True,True,False,False,True,False,True,False,6.319487999993726,644,67,stop,"{
+    ""decision"": 1,
+    ""confidence"": 0.8923157,
+    ""reason"": ""High SYNACK rate and loss suggest potential DDoS attack."",
+    ""cited_features"": [
+        ""synack"",
+        ""sloss"",
+        ""dloss""
+    ]
+}"
+UNSW_test_048892,qwen2.5:3b,HC_FN,1,0,0.87903816,0,0.87903816,True,True,True,False,False,True,False,True,False,6.519554800004698,640,72,stop,"{
+    ""decision"": 0,
+    ""confidence"": 0.87903816,
+    ""reason"": ""The flow shows benign characteristics with low attack probability."",
+    ""cited_features"": [
+        ""proto"",
+        ""state"",
+        ""dur"",
+        ""sttl"",
+        ""dttl""
+    ]
+}"
+UNSW_test_002186,qwen2.5:3b,HC_TP,1,1,0.9989128,1,0.9989128,True,True,True,True,True,True,False,False,False,7.630956599998171,645,96,stop,"{
+    ""decision"": 1,
+    ""confidence"": 0.9989128,
+    ""reason"": ""High attack probability (99.9%) with unusual FIN state and high packet loss."",
+    ""cited_features"": [
+        ""ct_state_ttl"",
+        ""ct_dst_ltm"",
+        ""ct_src_dport_ltm"",
+        ""ct_dst_sport_ltm"",
+        ""ct_dst_src_ltm""
+    ]
+}"

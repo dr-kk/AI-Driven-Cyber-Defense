@@ -1,0 +1,18 @@
+{
+  "cases": 1000,
+  "e3_accuracy": 0.496,
+  "e4a_accuracy": 0.501,
+  "accuracy_change_pp": 0.5000000000000004,
+  "prediction_changes": 495,
+  "both_correct": 251,
+  "both_wrong": 254,
+  "improved": 250,
+  "degraded": 245,
+  "e3_attack_rate": 0.504,
+  "e4a_attack_rate": 0.999,
+  "e3_false_positive_rate": 0.508,
+  "e4a_false_positive_rate": 0.998,
+  "e3_false_negative_rate": 0.5,
+  "e4a_false_negative_rate": 0.0,
+  "mcnemar_exact_p": 0.8573431434743845
+}

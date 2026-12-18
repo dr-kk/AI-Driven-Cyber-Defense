@@ -1,0 +1,12 @@
+FROM foundation-sec:1.1-8b
+
+TEMPLATE """{{ if .System }}<|system|>
+{{ .System }}
+{{ end }}<|user|>
+{{ .Prompt }}
+<|assistant|>
+{{ .Response }}"""
+
+PARAMETER stop "<|user|>"
+PARAMETER stop "<|system|>"
+PARAMETER stop "<|assistant|>"

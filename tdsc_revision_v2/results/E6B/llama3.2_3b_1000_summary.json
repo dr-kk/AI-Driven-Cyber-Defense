@@ -1,0 +1,30 @@
+{
+  "model": "llama3.2:3b",
+  "cases": 1000,
+  "gate_passed": 828,
+  "gate_coverage": 0.828,
+  "gate_accepted_errors": 331,
+  "gate_selective_risk": 0.3997584541062802,
+  "llm_invocations": 828,
+  "llm_invocation_rate": 0.828,
+  "final_accepted": 76,
+  "final_deferred": 924,
+  "final_coverage": 0.076,
+  "final_accepted_errors": 22,
+  "final_selective_risk": 0.2894736842105263,
+  "additional_errors_deferred_by_llm": 309,
+  "additional_correct_cases_deferred": 443,
+  "accepted_fp": 22,
+  "accepted_fn": 0,
+  "schema_compliance": 0.9577294685990339,
+  "feature_value_compliance": 0.392512077294686,
+  "median_llm_latency": 8.829022650010302,
+  "p95_llm_latency": 10.767053319998377,
+  "status_counts": {
+    "evidence_rejected": 468,
+    "llm_abstained": 249,
+    "gate_deferred": 172,
+    "accepted": 76,
+    "schema_rejected": 35
+  }
+}

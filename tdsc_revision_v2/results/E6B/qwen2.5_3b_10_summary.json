@@ -1,0 +1,27 @@
+{
+  "model": "qwen2.5:3b",
+  "cases": 10,
+  "gate_passed": 8,
+  "gate_coverage": 0.8,
+  "gate_accepted_errors": 6,
+  "gate_selective_risk": 0.75,
+  "llm_invocations": 8,
+  "llm_invocation_rate": 0.8,
+  "final_accepted": 8,
+  "final_deferred": 2,
+  "final_coverage": 0.8,
+  "final_accepted_errors": 6,
+  "final_selective_risk": 0.75,
+  "additional_errors_deferred_by_llm": 0,
+  "additional_correct_cases_deferred": 0,
+  "accepted_fp": 5,
+  "accepted_fn": 1,
+  "schema_compliance": 1.0,
+  "feature_value_compliance": 1.0,
+  "median_llm_latency": 7.401723299990408,
+  "p95_llm_latency": 7.919321894987661,
+  "status_counts": {
+    "accepted": 8,
+    "gate_deferred": 2
+  }
+}

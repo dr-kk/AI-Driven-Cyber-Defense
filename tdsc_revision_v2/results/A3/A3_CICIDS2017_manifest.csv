@@ -1,0 +1,9 @@
+File,Split,Rows,Benign,Attack,Features,Missing_labels,Nonfinite_or_nonnumeric_cells,SHA256
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,test,225745,97718,128027,78,0,68,6ff1580f5f81c0ae28a26f7631721018577f5f7c5e0feac28b795fcfe7b411ee
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,test,286467,127537,158930,78,0,742,ca1824c51bfbb7b3c72290a11be04366ba8815878c6a1cc5c44cb1cee269e99b
+Friday-WorkingHours-Morning.pcap_ISCX.csv,test,191033,189067,1966,78,0,244,53a41c24d570ea83b7ac55b2e94df94e7a8216aeb80a2af0246b6bc8bb543000
+Monday-WorkingHours.pcap_ISCX.csv,train,529918,529918,0,78,0,874,852c4beb34eda186f32561fa79df7a0747e92e1a6535b01270820dd9ffe17f34
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,validation,288602,288566,36,78,0,414,6bcda3857c2504676034e3ea57762d38393cc734cb377a726bd5cb153961b1b5
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,validation,170366,168186,2180,78,0,270,d67066211fb1689c78406f1506f4c44704ecb92088353d5c96d96d6474eb819d
+Tuesday-WorkingHours.pcap_ISCX.csv,train,445909,432074,13835,78,0,528,52b8692ae8c7d2ed04671fe2b98335693c0a92c7ab157d8c8b534d6523080851
+Wednesday-workingHours.pcap_ISCX.csv,train,692703,440031,252672,78,0,2594,893c27dc968bf7a8adef1689f90be55ca4a4dc3088fb63d6ff247ac56856df2a

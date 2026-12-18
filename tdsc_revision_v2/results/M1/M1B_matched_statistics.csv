@@ -1,0 +1,5 @@
+Model,Baseline,Baseline_errors,Integrated_errors,Errors_prevented,Errors_introduced,Net_reduction,McNemar_exact_p,Holm_adjusted_p
+qwen2.5_3b,Confidence-only matched,228,316,66,154,-88,2.7761179598977387e-09,8.328353879693216e-09
+qwen2.5_3b,Conflict-gate matched,224,316,9,101,-92,7.837961736461263e-21,3.1351846945845053e-20
+llama3.2_3b,Confidence-only matched,0,22,0,22,-22,4.76837158203125e-07,9.5367431640625e-07
+llama3.2_3b,Conflict-gate matched,0,22,0,22,-22,4.76837158203125e-07,9.5367431640625e-07
