@@ -1,0 +1,106 @@
+{
+  "archive": "TDSC_Revision_V2_20261218_1023.zip",
+  "bytes": 46390727,
+  "sha256": "fa646c4d887fa43452f4626e25f8deb49fd8d966cf63a0b55c5d3994722f8bd6",
+  "parts": [
+    {
+      "index": 0,
+      "start": 0,
+      "end": 2400000,
+      "bytes": 2400000,
+      "git_sha": "7843af055409c97d587e96f98a2290afbecf59ef",
+      "sha256": "54ba29b7367983df3ac7e04ef6be68350c1c52c0a8a9fcbdcaf114f125de9a3e",
+      "file": "part-000.bin"
+    },
+    {
+      "index": 1,
+      "start": 2400000,
+      "end": 7200000,
+      "bytes": 4800000,
+      "git_sha": "83a3094ca3ffc995ee7462602c6c5ce4b156a532",
+      "sha256": "8bea20236ee4c5c2744c764d7bebcffce8bfcb00b050fef4a26ea4b9c72221b6",
+      "file": "part-001.bin"
+    },
+    {
+      "index": 2,
+      "start": 7200000,
+      "end": 12000000,
+      "bytes": 4800000,
+      "git_sha": "086dd97ff1ea53a6bb04b053c71e162d9885a7c9",
+      "sha256": "de70feb23df059f6ef16875e6af2c7e53a9162f5df55b3a46241a85a4f8fef20",
+      "file": "part-002.bin"
+    },
+    {
+      "index": 3,
+      "start": 12000000,
+      "end": 16800000,
+      "bytes": 4800000,
+      "git_sha": "a0234aa1a4c98de1da74a8f143e41a8d082173b7",
+      "sha256": "ba09212909fab7e176961c5fd2832197a2400f4a021cc0706f0967ab2439aab3",
+      "file": "part-003.bin"
+    },
+    {
+      "index": 4,
+      "start": 16800000,
+      "end": 21600000,
+      "bytes": 4800000,
+      "git_sha": "a013563a369c829a775edd6ec7756c11ab806292",
+      "sha256": "ec351b721e2ff33253c69bb21e2c61a0714a9b1fb2557a765320d9f6a46f60a2",
+      "file": "part-004.bin"
+    },
+    {
+      "index": 5,
+      "start": 21600000,
+      "end": 26400000,
+      "bytes": 4800000,
+      "git_sha": "725b092968af6b34f783c4b888ac1f94d05eabcd",
+      "sha256": "0f61cd3cb529d39a86ddb80ded3ff58f0ddf9e9541f5146bd3769a0b12dff636",
+      "file": "part-005.bin"
+    },
+    {
+      "index": 6,
+      "start": 26400000,
+      "end": 31200000,
+      "bytes": 4800000,
+      "git_sha": "9fdaf1487122c531735179ea171b7fd4ea01ffc5",
+      "sha256": "7973f3e8e6cefd65290e7f924716a1bd0db91190761c3e7edb92ec2e89e263b5",
+      "file": "part-006.bin"
+    },
+    {
+      "index": 7,
+      "start": 31200000,
+      "end": 36000000,
+      "bytes": 4800000,
+      "git_sha": "944e04eae1e9ffe854201f3a90b2a1a57e1a44a6",
+      "sha256": "2df0d1151c9c646c062d3b9e90d7967ce228716a7c0ab0d802d65be84e233659",
+      "file": "part-007.bin"
+    },
+    {
+      "index": 8,
+      "start": 36000000,
+      "end": 40800000,
+      "bytes": 4800000,
+      "git_sha": "391c960a9b80952a48fcee8abde5edbbf445678f",
+      "sha256": "cbe221fc2ebaac65250a5fa9b8c7a768aede092e8ae0f765ae9c9056c2594096",
+      "file": "part-008.bin"
+    },
+    {
+      "index": 9,
+      "start": 40800000,
+      "end": 45600000,
+      "bytes": 4800000,
+      "git_sha": "84e2b33f6ca1197c0a6d3b2367b6ae0960e0ec37",
+      "sha256": "ee266d884101f1aea0055902ae8079b25a6335ea1579e77fe488e19324e3c579",
+      "file": "part-009.bin"
+    },
+    {
+      "index": 10,
+      "start": 45600000,
+      "end": 46390727,
+      "bytes": 790727,
+      "git_sha": "83d86c8711f02b23f90eac6c6a69a4ec4139e293",
+      "sha256": "2a0576b7b95c495a773e330e1d684b91fb7e6211053675d032c49e771e850bcf",
+      "file": "part-010.bin"
+    }
+  ]
+}
