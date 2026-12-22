@@ -1,6 +1,12 @@
 
 # TDSC E1 — Reproducible IDS Benchmark
 
+## TDSC revision v2 — complete reproducibility package
+
+The complete revision-v2 research artifacts are available on the [`tdsc-revision-v2` branch](https://github.com/dr-kk/AI-Driven-Cyber-Defense/tree/tdsc-revision-v2), including the original experimental archive, specialist-model results, four-model statistical audit, checksums, and reconstruction instructions. For a fixed version, use [the verified artifact commit](https://github.com/dr-kk/AI-Driven-Cyber-Defense/tree/d8152b77ac29620918fc8d9f0e74e376d8d3afb6).
+
+The original revision-v1 materials below are retained unchanged.
+
 This starter implements the first acceptance-critical experiment:
 CIC-IDS2017 binary intrusion detection with a leakage-safe temporal split and
 five baselines: Random Forest, XGBoost, 1D-CNN, CNN-LSTM, and Transformer.
